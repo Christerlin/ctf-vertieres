@@ -1,22 +1,22 @@
 {% extends "base.html" %}
-{% block title %}Vertières 1803 — La Bataille de la Liberté{% endblock %}
+{% block title %}Vertières 1803 — The Battle of Liberty{% endblock %}
 {% block content %}
 
 <div class="hero">
-  <p class="hero-eyebrow">⚔ Haïti · Saint-Domingue · 1803</p>
-  <h1 class="hero-title">Bataille de Vertières</h1>
-  <p class="hero-subtitle">Le Dernier Acte de la Révolution Haïtienne</p>
+  <p class="hero-eyebrow">⚔ Haiti · Saint-Domingue · 1803</p>
+  <h1 class="hero-title">Battle of Vertières</h1>
+  <p class="hero-subtitle">The Final Act of the Haitian Revolution</p>
   <div class="hero-divider"></div>
-  <p class="hero-date">18 Novembre 1803 — Plaine du Nord, Saint-Domingue</p>
+  <p class="hero-date">November 18, 1803 — Northern Plain, Saint-Domingue</p>
 </div>
 
 <div class="container" style="padding-bottom: 5rem;">
 
-  <!-- Image Battle -->
+  <!-- Battle Image -->
   <div class="card animate-in" style="text-align: center; padding: 1.5rem;">
     <img
       src="{{ url_for('static', filename='images/vertieres.jpg') }}"
-      alt="Bataille de Vertières — 18 novembre 1803"
+      alt="Battle of Vertières — November 18, 1803"
       style="
         width: 100%;
         max-height: 420px;
@@ -27,70 +27,70 @@
         display: block;
       "
     >
-    <p class="card-label" style="margin-top: 1rem;">Gravure historique · 1803</p>
+    <p class="card-label" style="margin-top: 1rem;">Historical engraving · 1803</p>
   </div>
 
   <!-- Historical Text -->
-  <div class="section-heading animate-in">Contexte Historique</div>
+  <div class="section-heading animate-in">Historical Context</div>
 
   <div class="card animate-in">
-    <p class="card-label">La Révolution Haïtienne</p>
+    <p class="card-label">The Haitian Revolution</p>
     <p style="margin-bottom: 1.2rem;">
-      La bataille de Vertières fut le dernier et le plus décisif affrontement de la Révolution Haïtienne.
-      Le <strong style="color: var(--gold-light);">18 novembre 1803</strong>, les forces indigènes commandées par le général
-      <strong style="color: var(--gold-light);">Jean-Jacques Dessalines</strong> s'opposèrent aux troupes coloniales françaises
-      du général Rochambeau sur les hauteurs de Vertières, au nord de Saint-Domingue.
+      The Battle of Vertières was the last and most decisive confrontation of the Haitian Revolution.
+      On <strong style="color: var(--gold-light);">November 18, 1803</strong>, indigenous forces commanded by General
+      <strong style="color: var(--gold-light);">Jean-Jacques Dessalines</strong> faced the French colonial troops
+      of General Rochambeau on the heights of Vertières, north of Saint-Domingue.
     </p>
     <p>
-      Cette victoire ouvrit la voie à la proclamation de l'indépendance d'<strong style="color: var(--gold-light);">Haïti</strong>
-      le 1er janvier 1804 — faisant de ce pays la première République Noire libre du monde,
-      et la seule nation née d'une révolte d'esclaves victorieuse dans l'histoire moderne.
+      This victory paved the way for the proclamation of <strong style="color: var(--gold-light);">Haiti's</strong>
+      independence on January 1st, 1804 — making it the first free Black Republic in the world,
+      and the only nation born from a victorious slave revolt in modern history.
     </p>
   </div>
 
   <!-- Capois Section -->
   <div class="card animate-in" style="border-color: var(--border-gold);">
-    <p class="card-label" style="color: var(--gold);">Le Héros de la Bataille</p>
+    <p class="card-label" style="color: var(--gold);">The Hero of the Battle</p>
     <h2 style="font-size: 1.8rem; margin-bottom: 1rem;">François Capois</h2>
     <p style="font-size: 1.05rem; font-style: italic; color: var(--cream); margin-bottom: 1.2rem;">
-      dit <strong style="color: var(--gold-light);">"Capois-La-Mort"</strong>
+      known as <strong style="color: var(--gold-light);">"Capois-La-Mort"</strong>
     </p>
 
     <blockquote>
-      "En avant ! En avant !"
-      <cite>— Général Capois, sous les balles françaises · 18 novembre 1803</cite>
+      "Forward! Forward!"
+      <cite>— General Capois, under French fire · November 18, 1803</cite>
     </blockquote>
 
     <p style="margin-top: 1.2rem;">
-      Né vers 1766 au Cap-Haïtien, François Capois s'illustra lors de la bataille de Vertières par une charge
-      héroïque d'une bravoure exceptionnelle. Son cheval fut abattu sous lui — il continua à pied.
-      Son chapeau fut emporté par une balle — il ne s'arrêta pas. Sa détermination était telle que
-      le général français <em>Rochambeau</em> ordonna un cessez-le-feu temporaire pour lui
-      rendre hommage devant ses propres troupes.
+      Born around 1766 in Cap-Haïtien, François Capois distinguished himself during the Battle of Vertières
+      through a heroic charge of exceptional bravery. His horse was shot down beneath him — he kept going on foot.
+      His hat was blown off by a bullet — he did not stop. His determination was such that
+      French General <em>Rochambeau</em> ordered a temporary ceasefire to pay him tribute
+      in front of his own troops.
     </p>
     <p style="margin-top: 1rem;">
-      Capois-La-Mort reste l'un des plus grands héros de l'indépendance haïtienne,
-      symbole absolu du courage face à l'oppression.
+      Capois-La-Mort remains one of the greatest heroes of Haitian independence,
+      an absolute symbol of courage in the face of oppression.
     </p>
   </div>
 
   <!-- Battle Stats -->
   <div class="stat-grid animate-in">
     <div class="stat-card">
-      <span class="stat-number">27 000</span>
-      <span class="stat-label">Combattants haïtiens</span>
+      <span class="stat-number">27,000</span>
+      <span class="stat-label">Haitian fighters</span>
     </div>
     <div class="stat-card">
       <span class="stat-number">1</span>
-      <span class="stat-label">Journée de bataille</span>
+      <span class="stat-label">Day of battle</span>
     </div>
     <div class="stat-card">
       <span class="stat-number">1804</span>
-      <span class="stat-label">Année d'indépendance</span>
+      <span class="stat-label">Year of independence</span>
     </div>
     <div class="stat-card">
       <span class="stat-number">#1</span>
-      <span class="stat-label">Première République Noire</span>
+      <span class="stat-label">First Black Republic</span>
     </div>
   </div>
 
@@ -99,14 +99,14 @@
 
   <div class="card animate-in" style="border-color: var(--red);">
     <p class="card-label" style="color: var(--red-bright);">⚑ CTF Challenge</p>
-    <h3 style="color: var(--red-bright); margin-bottom: 1rem;">Opération Liberté</h3>
+    <h3 style="color: var(--red-bright); margin-bottom: 1rem;">Operation Liberty</h3>
     <p style="margin-bottom: 1.2rem;">
-      Des documents classifiés concernant la bataille de Vertières ont été numérisés et stockés
-      sur ce serveur. Votre mission : retrouvez le rapport secret contenant le flag
-      en exploitant les failles de ce système.
+      Classified documents about the Battle of Vertières have been digitized and stored
+      on this server. Your mission: find the secret report containing the flag
+      by exploiting the vulnerabilities of this system.
     </p>
     <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem;">
-      <a href="/login" class="btn btn-primary">Accéder au système</a>
+      <a href="/login" class="btn btn-primary">Access the system</a>
     </div>
   </div>
 

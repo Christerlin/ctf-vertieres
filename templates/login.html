@@ -1,18 +1,18 @@
 {% extends "base.html" %}
-{% block title %}Connexion — Vertières CTF{% endblock %}
+{% block title %}Login — Vertières CTF{% endblock %}
 {% block content %}
 
 <div class="container" style="max-width: 460px; padding-top: 5rem; padding-bottom: 5rem;">
 
   <div style="text-align: center; margin-bottom: 3rem;">
     <p style="font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.3em; color: var(--red-bright); text-transform: uppercase; margin-bottom: 1rem;">
-      ⚑ Système Sécurisé
+      ⚑ Secured System
     </p>
     <h1 style="font-family: var(--display); font-size: 2rem; color: var(--gold); letter-spacing: 0.06em;">
-      Authentification
+      Authentication
     </h1>
     <p style="color: var(--text-secondary); margin-top: 0.5rem; font-size: 0.95rem;">
-      Accès aux archives de la bataille
+      Access to the battle archives
     </p>
   </div>
 
@@ -27,19 +27,19 @@
     <form method="POST" action="/login">
 
       <div class="form-group">
-        <label for="username">Identifiant</label>
+        <label for="username">Username</label>
         <input
           type="text"
           id="username"
           name="username"
-          placeholder="Entrez votre identifiant..."
+          placeholder="Enter your username..."
           autocomplete="off"
           autofocus
         >
       </div>
 
       <div class="form-group">
-        <label for="password">Mot de passe</label>
+        <label for="password">Password</label>
         <input
           type="password"
           id="password"
@@ -49,7 +49,7 @@
       </div>
 
       <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 0.5rem;">
-        Connexion →
+        Login →
       </button>
 
     </form>

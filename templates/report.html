@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}Rapport {{ report_id }} — Archives Vertières{% endblock %}
+{% block title %}Report {{ report_id }} — Vertières Archives{% endblock %}
 {% block content %}
 
 <div class="container" style="padding-top: 3rem; padding-bottom: 5rem;">
@@ -8,24 +8,24 @@
   <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 2.5rem;">
     <div>
       <p style="font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.3em; color: var(--gold-dim); text-transform: uppercase; margin-bottom: 0.3rem;">
-        Archives Classifiées
+        Classified Archives
       </p>
       <h1 style="font-family: var(--display); font-size: 1.8rem; color: var(--gold);">
-        Rapports de Bataille
+        Battle Reports
       </h1>
     </div>
     <div style="display: flex; align-items: center; gap: 0.8rem;">
       <span style="font-family: var(--mono); font-size: 0.7rem; color: var(--text-secondary);">{{ username }}</span>
-      <span class="badge badge-empereur">{{ role }}</span>
+      <span class="badge badge-emperor">{{ role }}</span>
     </div>
   </div>
 
-  <!-- Report Navigation — sèlman rapò 1 a 5 vizib -->
+  <!-- Report Navigation — only reports 1-5 visible -->
   <div class="report-nav">
     {% for i in range(1, 6) %}
     <a href="/battle-report?id={{ i }}"
        class="{% if report_id == i|string %}active{% endif %}">
-      Rapport {{ i }}
+      Report {{ i }}
     </a>
     {% endfor %}
     <a href="/dashboard">← Dashboard</a>
@@ -35,7 +35,7 @@
   <!-- Report Card -->
   <div class="card" style="border-color: {% if report.flag %}rgba(39,174,96,0.4){% else %}var(--border-gold){% endif %};">
 
-    <p class="card-label">Rapport Officiel · ID={{ report_id }}</p>
+    <p class="card-label">Official Report · ID={{ report_id }}</p>
 
     <h2 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--gold-light);">
       {{ report.title }}
@@ -53,14 +53,14 @@
     {% if report.flag %}
     <!-- FLAG -->
     <div class="flag-box" style="margin-top: 2rem;">
-      <p class="flag-label">🏴 FLAG TROUVÉ</p>
+      <p class="flag-label">🏴 FLAG FOUND</p>
       <p class="flag-value">{{ report.flag }}</p>
     </div>
 
     <div class="alert alert-success" style="margin-top: 1.5rem;">
-      <strong style="font-family: var(--display);">Félicitations !</strong>
-      Vous avez exploité avec succès toutes les vulnérabilités.
-      La bataille de Vertières vous appartient.
+      <strong style="font-family: var(--display);">Congratulations!</strong>
+      You have successfully exploited all vulnerabilities.
+      The Battle of Vertières belongs to you.
     </div>
     {% endif %}
 
@@ -68,7 +68,7 @@
 
   {% else %}
   <div class="alert alert-error">
-    Rapport ID {{ report_id }} introuvable dans les archives.
+    Report ID {{ report_id }} not found in the archives.
   </div>
   {% endif %}
 

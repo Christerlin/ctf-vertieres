@@ -25,11 +25,11 @@ def init_db():
     c.execute("SELECT * FROM users WHERE username='capois'")
     if not c.fetchone():
         c.execute("INSERT INTO users (username, password, role) VALUES (?, ?, ?)",
-                  ("capois", "liberty1803", "general"))
+                  ("capois", "liberty1803", "soldier"))
     c.execute("SELECT * FROM users WHERE username='dessalines'")
     if not c.fetchone():
         c.execute("INSERT INTO users (username, password, role) VALUES (?, ?, ?)",
-                  ("dessalines", "v3rt13r3s_3mp!", "empereur"))
+                  ("dessalines", "v3rt13r3s_3mp!", "emperor"))
     conn.commit()
     conn.close()
 
@@ -37,70 +37,70 @@ def init_db():
 
 BATTLE_REPORTS = {
     "1": {
-        "title": "Rapport I — Préparatifs de la Bataille",
-        "date": "17 novembre 1803",
+        "title": "Report I — Battle Preparations",
+        "date": "November 17, 1803",
         "content": (
-            "Les troupes haïtiennes, sous le commandement du général Jean-Jacques Dessalines, "
-            "se positionnent stratégiquement autour de la plaine de Vertières. "
-            "L'armée indigène compte environ 27 000 hommes, déterminés à en finir avec l'occupation française. "
-            "Les généraux Capois-La-Mort, Gabart et Clervaux reçoivent leurs ordres d'attaque."
+            "Haitian troops, under the command of General Jean-Jacques Dessalines, "
+            "strategically position themselves around the plain of Vertières. "
+            "The indigenous army counts approximately 27,000 men, determined to end the French occupation. "
+            "Generals Capois-La-Mort, Gabart and Clervaux receive their attack orders."
         ),
         "flag": None
     },
     "2": {
-        "title": "Rapport II — L'Assaut de Capois-La-Mort",
-        "date": "18 novembre 1803 — 10h00",
+        "title": "Report II — The Charge of Capois-La-Mort",
+        "date": "November 18, 1803 — 10:00 AM",
         "content": (
-            "Le général François Capois, dit 'Capois-La-Mort', lance une charge héroïque contre "
-            "les fortifications françaises du fort Vertières. Son cheval est abattu sous lui — il continue à pied, "
-            "son chapeau emporté par une balle. Sa bravoure est telle que le général français Rochambeau "
-            "ordonne un cessez-le-feu temporaire pour saluer son courage. "
-            "Le cri de Capois résonne sur le champ de bataille : 'En avant ! En avant !'"
+            "General François Capois, known as 'Capois-La-Mort', launches a heroic charge against "
+            "the French fortifications at Fort Vertières. His horse is shot down beneath him — he continues on foot, "
+            "his hat blown off by a bullet. His bravery is such that French General Rochambeau "
+            "orders a temporary ceasefire to salute his courage. "
+            "Capois' cry echoes across the battlefield: 'Forward! Forward!'"
         ),
         "flag": None
     },
     "3": {
-        "title": "Rapport III — La Percée Décisive",
-        "date": "18 novembre 1803 — 14h30",
+        "title": "Report III — The Decisive Breakthrough",
+        "date": "November 18, 1803 — 2:30 PM",
         "content": (
-            "Après des heures de combat acharné, les troupes haïtiennes percent les lignes françaises. "
-            "L'artillerie ennemie est neutralisée. Les soldats de Dessalines envahissent les positions "
-            "du général Rochambeau. La supériorité numérique et la détermination des insurgés "
-            "prennent définitivement le dessus. La victoire est à portée de main. "
-            "Les Français demandent à négocier leur reddition."
+            "After hours of fierce combat, Haitian troops break through the French lines. "
+            "The enemy artillery is neutralized. Dessalines' soldiers overrun "
+            "General Rochambeau's positions. The numerical superiority and determination of the insurgents "
+            "definitively takes the upper hand. Victory is within reach. "
+            "The French request to negotiate their surrender."
         ),
         "flag": None
     },
     "4": {
-        "title": "Rapport IV — La Capitulation Française",
-        "date": "18 novembre 1803 — 18h00",
+        "title": "Report IV — The French Capitulation",
+        "date": "November 18, 1803 — 6:00 PM",
         "content": (
-            "Rochambeau, acculé, envoie un émissaire pour négocier les termes de la reddition. "
-            "Il accepte d'évacuer Saint-Domingue sous 10 jours avec ses troupes restantes. "
-            "La nouvelle de la capitulation se répand comme une traînée de poudre parmi les insurgés. "
-            "Les tambours résonnent dans toute la plaine — la victoire est consommée."
+            "Rochambeau, cornered, sends an envoy to negotiate the terms of surrender. "
+            "He agrees to evacuate Saint-Domingue within 10 days with his remaining troops. "
+            "The news of the capitulation spreads like wildfire among the insurgents. "
+            "Drums resound across the entire plain — victory is complete."
         ),
         "flag": None
     },
     "5": {
-        "title": "Rapport V — Le Serment des Généraux",
-        "date": "19 novembre 1803",
+        "title": "Report V — The Generals' Oath",
+        "date": "November 19, 1803",
         "content": (
-            "Au lendemain de la victoire, Dessalines réunit ses généraux pour préparer la proclamation "
-            "d'indépendance. Capois-La-Mort, Pétion, Christophe et Clervaux prêtent serment de ne jamais "
-            "céder ce territoire à aucune puissance coloniale. "
-            "La date du 1er janvier 1804 est choisie pour la proclamation solennelle."
+            "In the aftermath of victory, Dessalines gathers his generals to prepare the proclamation "
+            "of independence. Capois-La-Mort, Pétion, Christophe and Clervaux swear never to "
+            "surrender this territory to any colonial power. "
+            "January 1st, 1804 is chosen as the date for the solemn proclamation."
         ),
         "flag": None
     },
     "23": {
-        "title": "Rapport XXIII — Archives Secrètes [ULTRA CLASSIFIÉ]",
-        "date": "1er janvier 1804 — Gonaïves",
+        "title": "Report XXIII — Secret Archives [ULTRA CLASSIFIED]",
+        "date": "January 1st, 1804 — Gonaïves",
         "content": (
-            "Jean-Jacques Dessalines proclame officiellement l'indépendance de la nation. "
-            "Le nom Saint-Domingue est effacé à jamais — la nouvelle nation s'appellera Haïti, "
-            "du nom taïno original de l'île, terre des hautes montagnes. "
-            "Ce document constitue l'acte de naissance de la première République Noire libre du monde."
+            "Jean-Jacques Dessalines officially proclaims the independence of the nation. "
+            "The name Saint-Domingue is erased forever — the new nation shall be called Haiti, "
+            "from the original Taino name of the island, land of high mountains. "
+            "This document constitutes the birth certificate of the first free Black Republic in the world."
         ),
         "flag": "CTF{vertieres_victory_1803}"
     }
@@ -124,8 +124,8 @@ def secret_dir():
 
 @app.route("/secret/credentials.txt")
 def secret_credentials():
-    # Credentials encodés en base64
-    encoded = "IyBGaWNoaWVyIGRlIGNvbmZpZ3VyYXRpb24g4oCUIE5FIFBBUyBFWFBPU0VSCiMgQ3LDqcOpIHBhciBsIGVxdWlwZSBzw6ljdXJpdMOpIOKAlCBPcMOpcmF0aW9uIExpYmVydMOpCgp1c2VybmFtZTogY2Fwb2lzCnBhc3N3b3JkOiBsaWJlcnR5MTgwMwpyb2xlOiBnZW5lcmFsCgojIE5vdGU6IGxlIHBhbmVsIGVzdCBhY2Nlc3NpYmxlIHZpYSAvZGFzaGJvYXJk"
+    # Credentials encoded in base64
+    encoded = "IyBDb25maWd1cmF0aW9uIGZpbGUg4oCUIERPIE5PVCBFWFBPU0UKIyBDcmVhdGVkIGJ5IHRoZSBzZWN1cml0eSB0ZWFtIOKAlCBPcGVyYXRpb24gTGliZXJ0eQoKdXNlcm5hbWU6IGNhcG9pcwpwYXNzd29yZDogbGliZXJ0eTE4MDMKcm9sZTogc29sZGllcgoKIyBOb3RlOiB0aGUgZGFzaGJvYXJkIGlzIGFjY2Vzc2libGUgdmlhIC9kYXNoYm9hcmQ="
     response = make_response(encoded)
     response.headers["Content-Type"] = "text/plain"
     return response
@@ -155,7 +155,7 @@ def login():
             resp.set_cookie("token", token, httponly=False)
             return resp
         else:
-            error = "Identifiants incorrects. Vérifiez votre nom d'utilisateur et mot de passe."
+            error = "Invalid credentials. Please check your username and password."
 
     return render_template("login.html", error=error)
 
@@ -185,7 +185,7 @@ def battle_report():
     role = payload.get("role")
     report_id = request.args.get("id", "1")
 
-    if role != "empereur":
+    if role != "emperor":
         resp = make_response(render_template("unauthorized.html", username=payload.get("username")))
         resp.headers["X-Debug-Token"] = SECRET_KEY
         return resp
@@ -221,6 +221,6 @@ if __name__ == "__main__":
 @app.errorhandler(500)
 def internal_error(e):
     tb = traceback.format_exc()
-    print("=== ERREUR 500 ===")
+    print("=== ERROR 500 ===")
     print(tb)
-    return f"<pre style='color:red;padding:20px'><b>ERREUR DÉTAILLÉE:</b>\n\n{tb}</pre>", 500
+    return f"<pre style='color:red;padding:20px'><b>ERROR DETAILS:</b>\n\n{tb}</pre>", 500

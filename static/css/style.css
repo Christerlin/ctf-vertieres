@@ -345,13 +345,13 @@ input:focus {
   border-radius: 2px;
 }
 
-.badge-general {
+.badge-soldier {
   background: rgba(201,168,76,0.1);
   color: var(--gold);
   border: 1px solid var(--gold-dim);
 }
 
-.badge-empereur {
+.badge-emperor {
   background: rgba(139,26,26,0.2);
   color: var(--red-bright);
   border: 1px solid var(--red);

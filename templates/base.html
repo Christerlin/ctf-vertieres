@@ -1,22 +1,21 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% block title %}Vertières 1803 — CTF{% endblock %}</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-  <!-- robots: check /robots.txt for site structure -->
 </head>
 <body>
 
 <nav>
   <a href="/" class="nav-brand">⚔ Vertiè<span>r</span>es</a>
   <ul class="nav-links">
-    <li><a href="/">Accueil</a></li>
-    <li><a href="/login">Connexion</a></li>
+    <li><a href="/">Home</a></li>
+    <li><a href="/login">Login</a></li>
     {% if request.cookies.get('token') %}
     <li><a href="/dashboard">Dashboard</a></li>
-    <li><a href="/logout">Déconnexion</a></li>
+    <li><a href="/logout">Logout</a></li>
     {% endif %}
   </ul>
 </nav>
@@ -24,7 +23,7 @@
 {% block content %}{% endblock %}
 
 <footer>
-  <span>BATAILLE DE VERTIÈRES</span> — 18 NOVEMBRE 1803 — BY CHRISTERLIN
+  <span>BATTLE OF VERTIÈRES</span> — NOVEMBER 18, 1803 — CTF CHALLENGE BY CHRISTERLIN
 </footer>
 
 </body>
