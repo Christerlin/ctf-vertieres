@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block title %}Vertières 1803 — La Bataille de la Liberté{% endblock %}
+{% block content %}
+
+<div class="hero">
+  <p class="hero-eyebrow">⚔ Haïti · Saint-Domingue · 1803</p>
+  <h1 class="hero-title">Bataille de Vertières</h1>
+  <p class="hero-subtitle">Le Dernier Acte de la Révolution Haïtienne</p>
+  <div class="hero-divider"></div>
+  <p class="hero-date">18 Novembre 1803 — Plaine du Nord, Saint-Domingue</p>
+</div>
+
+<div class="container" style="padding-bottom: 5rem;">
+
+  <!-- Image Battle -->
+  <div class="card animate-in" style="text-align: center; padding: 1.5rem;">
+    <img
+      src="{{ url_for('static', filename='images/vertieres.jpg') }}"
+      alt="Bataille de Vertières — 18 novembre 1803"
+      style="
+        width: 100%;
+        max-height: 420px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 2px;
+        border: 1px solid var(--border-gold);
+        display: block;
+      "
+    >
+    <p class="card-label" style="margin-top: 1rem;">Gravure historique · 1803</p>
+  </div>
+
+  <!-- Historical Text -->
+  <div class="section-heading animate-in">Contexte Historique</div>
+
+  <div class="card animate-in">
+    <p class="card-label">La Révolution Haïtienne</p>
+    <p style="margin-bottom: 1.2rem;">
+      La bataille de Vertières fut le dernier et le plus décisif affrontement de la Révolution Haïtienne.
+      Le <strong style="color: var(--gold-light);">18 novembre 1803</strong>, les forces indigènes commandées par le général
+      <strong style="color: var(--gold-light);">Jean-Jacques Dessalines</strong> s'opposèrent aux troupes coloniales françaises
+      du général Rochambeau sur les hauteurs de Vertières, au nord de Saint-Domingue.
+    </p>
+    <p>
+      Cette victoire ouvrit la voie à la proclamation de l'indépendance d'<strong style="color: var(--gold-light);">Haïti</strong>
+      le 1er janvier 1804 — faisant de ce pays la première République Noire libre du monde,
+      et la seule nation née d'une révolte d'esclaves victorieuse dans l'histoire moderne.
+    </p>
+  </div>
+
+  <!-- Capois Section -->
+  <div class="card animate-in" style="border-color: var(--border-gold);">
+    <p class="card-label" style="color: var(--gold);">Le Héros de la Bataille</p>
+    <h2 style="font-size: 1.8rem; margin-bottom: 1rem;">François Capois</h2>
+    <p style="font-size: 1.05rem; font-style: italic; color: var(--cream); margin-bottom: 1.2rem;">
+      dit <strong style="color: var(--gold-light);">"Capois-La-Mort"</strong>
+    </p>
+
+    <blockquote>
+      "En avant ! En avant !"
+      <cite>— Général Capois, sous les balles françaises · 18 novembre 1803</cite>
+    </blockquote>
+
+    <p style="margin-top: 1.2rem;">
+      Né vers 1766 au Cap-Haïtien, François Capois s'illustra lors de la bataille de Vertières par une charge
+      héroïque d'une bravoure exceptionnelle. Son cheval fut abattu sous lui — il continua à pied.
+      Son chapeau fut emporté par une balle — il ne s'arrêta pas. Sa détermination était telle que
+      le général français <em>Rochambeau</em> ordonna un cessez-le-feu temporaire pour lui
+      rendre hommage devant ses propres troupes.
+    </p>
+    <p style="margin-top: 1rem;">
+      Capois-La-Mort reste l'un des plus grands héros de l'indépendance haïtienne,
+      symbole absolu du courage face à l'oppression.
+    </p>
+  </div>
+
+  <!-- Battle Stats -->
+  <div class="stat-grid animate-in">
+    <div class="stat-card">
+      <span class="stat-number">27 000</span>
+      <span class="stat-label">Combattants haïtiens</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-number">1</span>
+      <span class="stat-label">Journée de bataille</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-number">1804</span>
+      <span class="stat-label">Année d'indépendance</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-number">#1</span>
+      <span class="stat-label">Première République Noire</span>
+    </div>
+  </div>
+
+  <!-- CTF Intro -->
+  <div class="divider"></div>
+
+  <div class="card animate-in" style="border-color: var(--red);">
+    <p class="card-label" style="color: var(--red-bright);">⚑ CTF Challenge</p>
+    <h3 style="color: var(--red-bright); margin-bottom: 1rem;">Opération Liberté</h3>
+    <p style="margin-bottom: 1.2rem;">
+      Des documents classifiés concernant la bataille de Vertières ont été numérisés et stockés
+      sur ce serveur. Votre mission : retrouvez le rapport secret contenant le flag
+      en exploitant les failles de ce système.
+    </p>
+    <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem;">
+      <a href="/login" class="btn btn-primary">Accéder au système</a>
+    </div>
+  </div>
+
+</div>
+
+{% endblock %}

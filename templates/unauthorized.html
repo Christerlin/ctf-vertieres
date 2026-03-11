@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Accès Refusé — Vertières CTF{% endblock %}
+{% block content %}
+
+<div class="container" style="padding-top: 5rem; padding-bottom: 5rem;">
+
+  <div class="unauthorized-box">
+    <p class="unauthorized-code">403</p>
+    <p class="unauthorized-title">ACCÈS NON AUTORISÉ</p>
+    <p style="color: var(--text-secondary); max-width: 420px; margin: 0 auto 2rem; font-size: 0.95rem;">
+      Les rapports de bataille sont réservés à l'Empereur.
+      Vous êtes connecté en tant que
+      <strong style="color: var(--gold-light);">{{ username }}</strong>
+      avec le rôle
+      <span class="badge badge-general" style="vertical-align: middle;">general</span>.
+    </p>
+
+    <div class="alert alert-warning" style="max-width: 500px; margin: 0 auto 2rem; text-align: left;">
+      <strong style="font-family: var(--display); letter-spacing: 0.05em;">Indice :</strong>
+      Votre rôle est encodé dans votre token JWT.
+      JWT utilise base64 — pas du chiffrement. Inspectez votre cookie <code style="font-family: var(--mono); color: var(--gold);">token</code>.
+    </div>
+
+    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+      <a href="/dashboard" class="btn btn-secondary">← Dashboard</a>
+      <a href="/login" class="btn btn-danger">Changer de compte</a>
+    </div>
+  </div>
+
+</div>
+
+{% endblock %}

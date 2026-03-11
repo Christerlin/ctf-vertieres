@@ -1,0 +1,9 @@
+services:
+  ctf-vertieres:
+    build: .
+    container_name: ctf-vertieres
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app    # ← montre dosye lokal la dirèkteman
+    restart: unless-stopped
