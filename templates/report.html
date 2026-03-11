@@ -20,12 +20,12 @@
     </div>
   </div>
 
-  <!-- Report Navigation (IDOR) -->
+  <!-- Report Navigation — sèlman rapò 1 a 5 vizib -->
   <div class="report-nav">
-    {% for i in range(1, total + 1) %}
+    {% for i in range(1, 6) %}
     <a href="/battle-report?id={{ i }}"
        class="{% if report_id == i|string %}active{% endif %}">
-      Rapport {{ i }}{% if i == 4 %} 🔐{% endif %}
+      Rapport {{ i }}
     </a>
     {% endfor %}
     <a href="/dashboard">← Dashboard</a>
@@ -59,29 +59,12 @@
 
     <div class="alert alert-success" style="margin-top: 1.5rem;">
       <strong style="font-family: var(--display);">Félicitations !</strong>
-      Vous avez exploité avec succès la vulnérabilité IDOR et avez modifié votre JWT.
+      Vous avez exploité avec succès toutes les vulnérabilités.
       La bataille de Vertières vous appartient.
     </div>
     {% endif %}
 
   </div>
-
-  <!-- Exploitation Summary -->
-  {% if report.flag %}
-  <div class="card" style="margin-top: 1.5rem;">
-    <p class="card-label">Récapitulatif du Challenge</p>
-    <div class="terminal">
-      <span class="comment"># Étapes complétées ✓</span><br>
-      <span class="comment">1. Découverte de /robots.txt</span><br>
-      <span class="comment">2. Accès à /secret/credentials.txt</span><br>
-      <span class="comment">3. Connexion avec capois:liberty1803</span><br>
-      <span class="comment">4. Modification du JWT (role: user → admin)</span><br>
-      <span class="comment">5. Exploitation IDOR sur /battle-report?id=4</span><br>
-      <br>
-      <span style="color: #7ec87e;">FLAG: {{ report.flag }}</span>
-    </div>
-  </div>
-  {% endif %}
 
   {% else %}
   <div class="alert alert-error">

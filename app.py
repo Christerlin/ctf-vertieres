@@ -72,15 +72,35 @@ BATTLE_REPORTS = {
         "flag": None
     },
     "4": {
-        "title": "Rapport IV — La Victoire & L'Indépendance [CLASSIFIÉ]",
+        "title": "Rapport IV — La Capitulation Française",
         "date": "18 novembre 1803 — 18h00",
         "content": (
-            "La bataille de Vertières se termine par une victoire totale des forces haïtiennes. "
-            "Rochambeau capitule et accepte d'évacuer Saint-Domingue sous 10 jours. "
-            "Le 1er janvier 1804, Jean-Jacques Dessalines proclame l'indépendance d'Haïti, "
-            "faisant de ce pays la première République Noire libre du monde, "
-            "et la première nation née d'une révolte d'esclaves victorieuse. "
-            "Vertières restera à jamais le symbole de la liberté et de la dignité humaine."
+            "Rochambeau, acculé, envoie un émissaire pour négocier les termes de la reddition. "
+            "Il accepte d'évacuer Saint-Domingue sous 10 jours avec ses troupes restantes. "
+            "La nouvelle de la capitulation se répand comme une traînée de poudre parmi les insurgés. "
+            "Les tambours résonnent dans toute la plaine — la victoire est consommée."
+        ),
+        "flag": None
+    },
+    "5": {
+        "title": "Rapport V — Le Serment des Généraux",
+        "date": "19 novembre 1803",
+        "content": (
+            "Au lendemain de la victoire, Dessalines réunit ses généraux pour préparer la proclamation "
+            "d'indépendance. Capois-La-Mort, Pétion, Christophe et Clervaux prêtent serment de ne jamais "
+            "céder ce territoire à aucune puissance coloniale. "
+            "La date du 1er janvier 1804 est choisie pour la proclamation solennelle."
+        ),
+        "flag": None
+    },
+    "23": {
+        "title": "Rapport XXIII — Archives Secrètes [ULTRA CLASSIFIÉ]",
+        "date": "1er janvier 1804 — Gonaïves",
+        "content": (
+            "Jean-Jacques Dessalines proclame officiellement l'indépendance de la nation. "
+            "Le nom Saint-Domingue est effacé à jamais — la nouvelle nation s'appellera Haïti, "
+            "du nom taïno original de l'île, terre des hautes montagnes. "
+            "Ce document constitue l'acte de naissance de la première République Noire libre du monde."
         ),
         "flag": "CTF{vertieres_victory_1803}"
     }
