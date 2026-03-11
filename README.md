@@ -4,7 +4,7 @@
 
 Challenge Web de type CTF basé sur la **Bataille de Vertières (18 novembre 1803)**.  
 Difficulté : **Intermédiaire** | Catégorie : **Web Security**  
-Flag final : `CTF{vertieres_victory_1803}`
+1 flag
 
 ---
 
