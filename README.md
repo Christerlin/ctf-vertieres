@@ -29,11 +29,13 @@ Can you reach the secret document?
 
 Web Application Security
 
+## Dificulty 
+Easy
+
 ⸻
 
 ## Skills Required
 
-Participants may need knowledge of:
 	•	Web enumeration
 	•	Base64 decoding
 	•	JWT analysis and manipulation
