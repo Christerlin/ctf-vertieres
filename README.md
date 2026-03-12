@@ -19,7 +19,7 @@ The French colonial forces are losing control of Saint-Domingue. As the decisive
 
 However, rumors say that the system has several weaknesses.
 
-You are an outsider trying to break into the platform and obtain the classified report before the battle begins.
+You are an outsider trying to break into the platform and obtain the classified report.
 
 Can you reach the secret document?
 
